@@ -50,6 +50,22 @@ Design a automatic color sorting sorting machine for domestic purpose purpose ,w
 ### Problem definition version 1.3
  Design a automatic color sorting sorting machine for domestic purpose purpose ,which is able to to accurately sort buttons 
 ,with effective cost,better capacity and consuming a affordable power.for 4 hours,it must cost 2000 and the number of buttons sorted are 25.It  must be able to sort the buttons based on colour of the buttons,hold the buttons and push the buttons into respective containers.
+### 2.Conceptual design and product architecture
+## 2.1 Establish functions
+ 1. Store the buttons
+1. Process the buttons
+1. Sense the buttons
+1. Move the buttons to their respective containers
+1. Beeps after sorting 25 buttons 
+1. Put buttons into the sorter
+1. Model must be able to switch on or off
+1. Process the buttons
+1. Must run on battery
+1. Putting the buttons into container
+1. Slide the buttons
+
+
+
 
 
 
