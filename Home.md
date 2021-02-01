@@ -63,7 +63,11 @@ Design a automatic color sorting sorting machine for domestic purpose purpose ,w
 1. Must run on battery
 1. Putting the buttons into container
 1. Slide the buttons
-
+## 2.2 Function tree
+## 2.3 Function Clustering
+1. Button Handling
+1. Button Processing
+1. Indication
 
 
 
